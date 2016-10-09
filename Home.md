@@ -1,10 +1,10 @@
-This page contains information about the measurements which were carried out with the Task-Distributor script and it contains some of the results.
+This page contains information about the measurements which were carried out with the [Task-Distributor](https://github.com/christianbaun/task-distributor) script and it contains some of the results.
 
 The measurements were carried out on a cluster of 8 [Raspberry Pi](http://www.raspberrypi.org/) Model B single-board computers. Each node was overclocked to 800 MHz, connected to a 100 Mbps Ethernet switch and equipped with a 16 GB SanDisk Ultra Class 10 SDHC card. The operating system used [Raspbian](http://www.raspbian.org/) (image date: 2014-06-20) containing [Linux kernel](https://www.kernel.org/) version 3.12.
 
 # Procedure #
 
-Measurements were carried out automatically with this script **benchmark\_start.sh**.
+Measurements were carried out automatically with this script **benchmark_start.sh**.
 
 ```
 #!/bin/bash
@@ -42,7 +42,7 @@ do
 done
 ```
 
-This script **benchmark\_analyze.sh** collects the results from the measurement files, sums them up and prints them in a way which is easy to read.
+This script **benchmark_analyze.sh** collects the results from the measurement files, sums them up and prints them in a way which is easy to read.
 
 ```
 #!/bin/bash
